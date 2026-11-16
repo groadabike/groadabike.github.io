@@ -5,6 +5,7 @@ title: CV
 nav: false
 nav_order: 6
 target: _blank
+published: false
 ---
 # ---
 # layout: cv

@@ -3,7 +3,30 @@ github_users:
 
 repo_description_lines_max: 2
 
-github_repos:
-  - claritychallenge/clarity
-  - cadenzaProject/how-share-software-github
-  - cadenzaProject/cadenza_tutorials
+# Repositories grouped by category.
+# Each group is rendered as its own section on /repositories/.
+#   name:        section title
+#   icon:        any Font Awesome class (optional)
+#   description: one-line intro shown under the title (optional)
+#   repos:       list of owner/repo
+github_repo_groups:
+  - name: Toolkits
+    icon: fa-solid fa-toolbox
+    description: Open-source software and baselines for machine-learning challenges.
+    repos:
+      - claritychallenge/clarity
+
+  - name: AI & Research Experiments
+    icon: fa-solid fa-flask
+    description: Experimental code and research prototypes.
+    repos:
+      - groadabike/histology-experiments
+
+  - name: Tutorials & Books
+    icon: fa-solid fa-book-open
+    description: Learning material, Jupyter Books and how-to guides.
+    repos:
+      - cadenzaProject/cadenza_tutorials
+      - cadenzaProject/how-share-software-github
+
+
