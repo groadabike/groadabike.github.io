@@ -26,7 +26,8 @@ github_repo_groups:
     icon: fa-solid fa-book-open
     description: Learning material, Jupyter Books and how-to guides.
     repos:
-      - cadenzaProject/cadenza_tutorials
-      - cadenzaProject/how-share-software-github
+      - CadenzaProject/Construction_CLIP2
+      - CadenzaProject/cadenza_tutorials
+      - CadenzaProject/how-share-software-github
 
 
