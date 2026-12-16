@@ -1,7 +1,7 @@
 ---
 layout: page
 title: PhD Project
-description: Deep Learning Approaches for Automatic Sung Speech Recognition
+description: 
 img: assets/img/projects/phd/phd_menu.png
 importance: 1
 category: PhD
@@ -13,10 +13,10 @@ giscus_comments: true
 
 I did my PhD at the University of Sheffield during the years 2018-2022 {% cite RoaPHD %}.
 
-My research focuses on automatic sung speech recognition and lyric transcription using deep learning and audio signal processing techniques.
-Through this project, I explore the challenges of understanding singing voices, including the effects of musical accompaniment,
+My research focused on automatic sung speech recognition and lyric transcription using deep learning and audio signal processing techniques.
+Through this project, I explored the challenges of understanding singing voices, including the effects of musical accompaniment,
 pitch variation, and reduced intelligibility compared to spoken speech.
-The project combines research on dataset creation, vocal source separation, acoustic modelling, and machine learning methods for recognizing lyrics in music.
+The project combined research on dataset creation, vocal source separation, acoustic modelling, and machine learning methods for recognizing lyrics in music.
 
 ## Abstract
 
